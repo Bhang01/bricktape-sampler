@@ -8,16 +8,20 @@ Program beats with 6 pages and song mode, play them live through 16 performance 
 
 ## Download
 
-**[⬇ Download the latest version](https://github.com/Bhang01/bricktape-sampler/releases/latest)** — this link always opens the newest release. Get the file ending in `_Knulli_TrimUI_Brick.zip` from the release's **Assets** (the current one is `BrickTape_Sampler_v1.14.0-beta_Knulli_TrimUI_Brick.zip`). Older versions are on the [Releases page](https://github.com/Bhang01/bricktape-sampler/releases).
+**[⬇ Download the latest version](https://github.com/Bhang01/bricktape-sampler/releases/latest)** — this link always opens the newest release. Get the file ending in `_Knulli_TrimUI_Brick.zip` from the release's **Assets** (the current one is `BrickTape_Sampler_v1.15.0-beta_Knulli_TrimUI_Brick.zip`). Older versions are on the [Releases page](https://github.com/Bhang01/bricktape-sampler/releases).
 
-### What's new in 1.14.0 beta
-- **Hear sounds before you load them.** In the *Load into pad* browser (**Y** on PADS), the WAV, MP3 or FLAC you land on plays by itself after a moment. A **PLAYING** bar shows how far it has got, **L2** plays it again and **R2** turns previews off or on.
-- **Fix:** the screen no longer freezes while a long MP3 previews (in the browser and on KITS → SOUNDS). Previews now load in the background.
-- Everything from 1.13.0 is included. Full notes: [v1.14.0-beta release](https://github.com/Bhang01/bricktape-sampler/releases/tag/v1.14.0-beta).
+### What's new in 1.15.0 beta
+- **SONG tab** right after SEQ: chain pages A–F, see the whole song with a timeline, save and load named songs.
+- **MIDI that talks both ways:** send MIDI clock or follow another device's clock, notes out from pads and the sequencer, one channel or a channel per track, MIDI thru between devices, program change picks the page.
+- **USB audio out from any page** (*menu → MIDI & USB AUDIO OUT → Play to*).
+- **Loudness screen** (MIXER → L2/R2): LUFS, true peak, RMS, LRA and more, with a **green / yellow / red** view of where it clips.
+- **Name your mixer tracks**, and **reorder the master effects** (EQ, compressor, clipper and more).
+- From 1.14: hear WAV, MP3 and FLAC sounds before you load them, and no more freezing on long MP3s.
+- Full notes: [v1.15.0-beta release](https://github.com/Bhang01/bricktape-sampler/releases/tag/v1.15.0-beta).
 
 ## Install
 
-**Updating from 1.12 or 1.13:** only 2 files change. Open the downloaded zip, go into **roms → ports → bricktape**, and drag **`bricktape`** and **`README.md`** into the same folder on the Brick's SD card (the card is called **SHARE**), choosing **Replace**. Your projects, samples and kits stay as they are.
+**Updating from 1.12, 1.13 or 1.14:** only 2 files change. Open the downloaded zip, go into **roms → ports → bricktape**, and drag **`bricktape`** and **`README.md`** into the same folder on the Brick's SD card (the card is called **SHARE**), choosing **Replace**. Your projects, samples and kits stay as they are.
 
 **First install, or updating from 1.6.4:**
 1. Unzip the release on your computer.
@@ -29,6 +33,7 @@ Quit with **SELECT + START**, the START menu, or HOTKEY + START.
 
 ## Highlights
 
+- **New in 1.15:** a SONG tab, two-way MIDI (clock send / follow, notes out, thru), USB audio out from any page, a loudness screen with a clipping view, named mixer tracks, reorderable master effects
 - **New in 1.14:** sound previews in the *Load into pad* browser for WAV, MP3 and FLAC (L2 replays, R2 on/off), and previews no longer freeze the screen
 - **New in 1.13:** resample the internal audio (free or 1–16 bars, on the beat) and a record window for the built-in mic, USB or resample; four chop modes (Grid, Bars up to 64, Threshold, Lazy) each with its own settings; explode chops onto any track and pad; copy / paste / delete pads; autosave; a SYNTHWAVE visual with a dancer who dances to the tempo. Fixes: CHOP settings, instruments drifting off the beat after a page change, an older session opening after quitting
 - An 8-track step sequencer with 6 pages (A–F), song mode and named songs, randomize from real dance rhythms, mute / solo per pad
